@@ -1,0 +1,11 @@
+[package]
+name = "dotnet-fileless-analyzer"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+clr_profiler = { git = "https://github.com/camdenreslink/clr-profiler" }
+uuid = { version = "0.8", features = ["v4"] }
