@@ -1,1 +1,6 @@
 /target
+/Payload/bin
+/Payload/obj
+/MalwareSim/bin
+/MalwareSim/obj
+
